@@ -1,0 +1,26 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1797365882
+<< error_s >>
+rect 159 1433 217 1439
+rect 159 1399 171 1433
+rect 159 1393 217 1399
+rect 159 1137 217 1143
+rect 159 1103 171 1137
+rect 159 1097 217 1103
+rect 101 335 159 341
+rect 101 301 113 335
+rect 101 295 159 301
+rect 101 141 159 147
+rect 101 107 113 141
+rect 101 101 159 107
+use sky130_fd_pr__nfet_01v8_BXHNFL  nm
+timestamp 0
+transform 1 0 130 0 1 221
+box -211 -252 211 252
+use sky130_fd_pr__pfet_01v8_452XNZ  pm
+timestamp 0
+transform 1 0 188 0 1 1268
+box -211 -303 211 303
+<< end >>

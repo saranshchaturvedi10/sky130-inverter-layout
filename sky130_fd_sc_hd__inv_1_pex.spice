@@ -1,0 +1,22 @@
+* NGSPICE file created from sky130_fd_sc_hd__inv_1.ext - technology: sky130A
+
+.subckt sky130_fd_sc_hd__inv_1 A VGND VNB VPB VPWR Y
+X0 Y A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+X1 Y A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+C0 VPB A 0.03924f
+C1 VPB VPWR 0.06025f
+C2 VPB Y 0.01569f
+C3 VPB VGND 0.0116f
+C4 A VPWR 0.04334f
+C5 A Y 0.0459f
+C6 A VGND 0.04586f
+C7 VPWR Y 0.13297f
+C8 VPWR VGND 0.03268f
+C9 Y VGND 0.1035f
+C10 VGND VNB 0.21655f
+C11 Y VNB 0.08362f
+C12 VPWR VNB 0.18067f
+C13 A VNB 0.11625f
+C14 VPB VNB 0.33898f
+.ends
+
