@@ -15,6 +15,9 @@ Layout under test: sky130_fd_sc_hd__inv_1 (library standard cell).
 |---|---|---|---|
 | tphl | 46.1 ps | 47.5 ps | +2.9% |
 | tplh | 93.0 ps | 96.0 ps | +3.2% |
+![Magic layout of sky130_fd_sc_hd__inv_1](layout.png)
+![ngspice delay results](results.png)
+
 
 ## Run
     magic -dnull -noconsole -T sky130A flow.tcl
@@ -23,3 +26,4 @@ Layout under test: sky130_fd_sc_hd__inv_1 (library standard cell).
 
 ## In progress
 Hand-built inverter from sky130 pcell transistors (placed, not yet routed).
+
